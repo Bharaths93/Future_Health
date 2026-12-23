@@ -1,0 +1,146 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600;700&family=Reem+Kufi:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-night-ink: #0E1116;
+  --color-deep-dusk: #1A1F2B;
+  --color-ember: #F2A154;
+  --color-dawn-rose: #E9826F;
+  --color-sea-glass: #7FC8B5;
+  --color-sand: #EFE3CF;
+  --color-urgent-care: #D4A574;
+  --color-dim-ember: #8B6B3D;
+  --color-muted-dusk: #2A2F3B;
+
+  --font-arabic-ui: 'IBM Plex Sans Arabic', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-arabic-display: 'Reem Kufi', 'IBM Plex Sans Arabic', sans-serif;
+  --font-latin-ui: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-latin-display: 'Instrument Serif', Georgia, serif;
+
+  --min-touch-target: 44px;
+}
+
+/* Fluid Typography Scales */
+.font-hero {
+  font-size: clamp(2.5rem, 8vw, 6rem);
+  line-height: 1.1;
+}
+
+.font-h1 {
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  line-height: 1.2;
+}
+
+.font-h2 {
+  font-size: clamp(1.5rem, 3vw, 2.25rem);
+  line-height: 1.3;
+}
+
+.font-h3 {
+  font-size: clamp(1.25rem, 2vw, 1.75rem);
+  line-height: 1.4;
+}
+
+.font-body {
+  font-size: clamp(1rem, 1.125vw, 1.125rem);
+}
+
+.font-small {
+  font-size: clamp(0.8125rem, 0.9vw, 0.875rem);
+}
+
+.font-xs {
+  font-size: clamp(0.6875rem, 0.8vw, 0.75rem);
+}
+
+/* Base Body Styles */
+html,
+body {
+  background-color: var(--color-night-ink);
+  color: var(--color-sand);
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Arabic typography rules: line-height 1.8 body, NO letter-spacing */
+html[dir='rtl'],
+[dir='rtl'] {
+  font-family: var(--font-arabic-ui);
+  line-height: 1.8;
+  letter-spacing: 0 !important;
+}
+
+[dir='rtl'] .font-display {
+  font-family: var(--font-arabic-display);
+}
+
+/* Latin typography rules */
+html[dir='ltr'],
+[dir='ltr'] {
+  font-family: var(--font-latin-ui);
+  line-height: 1.6;
+}
+
+[dir='ltr'] .font-display {
+  font-family: var(--font-latin-display);
+  letter-spacing: -0.02em;
+}
+
+/* Ensure minimum touch target size */
+button,
+a,
+input,
+select,
+[role='button'],
+[role='tab'],
+[role='switch'] {
+  min-height: 44px;
+  min-width: 44px;
+}
+
+/* Reduced Motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+.reduced-motion *,
+.reduced-motion *::before,
+.reduced-motion *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+  scroll-behavior: auto !important;
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0E1116;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2A2F3B;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #F2A15440;
+}

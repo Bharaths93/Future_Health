@@ -1,0 +1,8 @@
+# Nawayah AI Coach Orchestrator
+openai==1.47.0
+httpx==0.27.2
+pydantic==2.9.2
+pydantic-settings==2.5.2
+pytest==8.3.3
+ruff==0.6.8
+

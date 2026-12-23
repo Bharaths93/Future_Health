@@ -1,0 +1,20 @@
+id: trigger_recovery
+name_en: Trigger Recovery on Comeback Action
+name_ar: تفعيل التعافي بعد خطوة العودة
+description_en: Transitions user from lapsed state to recovering once a comeback action is completed.
+description_ar: ينقل المستخدم من حالة التوقف إلى حالة التعافي فور إكمال خطوة العودة.
+priority: 85
+from_states:
+  - lapsed
+  - recovering
+conditions:
+  - field: comeback_completed
+    operator: "=="
+    value: true
+actions:
+  - action_type: transition_state
+    target_state: recovering
+    details:
+      restore_intensity: true
+rationale_en: Comeback action completed successfully. Transitioning user to recovery phase.
+rationale_ar: تم إكمال خطوة العودة بنجاح. تم نقل المستخدم إلى مرحلة التعافي.

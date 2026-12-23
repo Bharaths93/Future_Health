@@ -1,0 +1,26 @@
+id: reduce_target_low_sleep
+name_en: Reduce Target on Low Sleep
+name_ar: خفض الهدف عند قلة النوم
+description_en: Automatically reduces the target action size when sleep is below 6 hours and completion is under 50%.
+description_ar: يخفض حجم النشاط المقترح تلقائياً عندما يقل النوم عن ٦ ساعات وتكون نسبة الإنجاز أقل من ٥٠٪.
+priority: 80
+from_states:
+  - maintaining
+  - struggling
+  - starting
+conditions:
+  - field: sleep_hours
+    operator: "<"
+    value: 6.0
+  - field: completion_pct
+    operator: "<"
+    value: 50.0
+actions:
+  - action_type: transition_state
+    target_state: struggling
+  - action_type: resize_action
+    target_size: very_small
+    details:
+      reason: sleep_deprivation
+rationale_en: User has had less than 6 hours of sleep and completion dropped below 50%. Downsizing action to prevent overload.
+rationale_ar: حصل المستخدم على أقل من ٦ ساعات نوم وانخفض الإنجاز عن ٥٠٪. تم تصغير حجم النشاط لمنع الإجهاد.

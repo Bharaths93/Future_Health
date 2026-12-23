@@ -1,0 +1,21 @@
+id: offer_smaller_low_motivation
+name_en: Offer Smaller Action on Low Motivation
+name_ar: تقديم نشاط أصغر عند انخفاض الدافعية
+description_en: Proposes a very small 2-minute version when user motivation or energy is low.
+description_ar: يقترح نسخة مصغرة لمدة دقيقتين عندما تنخفض طاقة أو دافعية المستخدم.
+priority: 75
+from_states:
+  - maintaining
+  - struggling
+  - starting
+conditions:
+  - field: motivation
+    operator: "=="
+    value: low
+actions:
+  - action_type: resize_action
+    target_size: very_small
+    details:
+      use_minimum_version: true
+rationale_en: User reported low motivation. Sizing action down to minimum version (2 minutes) to preserve habit continuity.
+rationale_ar: أبلغ المستخدم عن انخفاض الحافز. تم تقليص النشاط إلى النسخة الدنيا (دقيقتان) للحفاظ على استمرارية العادة.

@@ -1,0 +1,21 @@
+id: trigger_lapse
+name_en: Trigger Lapsed State
+name_ar: تفعيل حالة التوقف السلوكي
+description_en: Transitions user to lapsed state when 5 consecutive days of behavior events are missed (excluding app opens).
+description_ar: ينقل المستخدم إلى حالة التوقف بعد مرور ٥ أيام متتالية دون تسجيل أحداث سلوكية فعلية (مع استبعاد فتح التطبيق).
+priority: 90
+from_states:
+  - maintaining
+  - struggling
+  - starting
+conditions:
+  - field: consecutive_missed_days
+    operator: ">="
+    value: 5
+actions:
+  - action_type: transition_state
+    target_state: lapsed
+    details:
+      trigger_protocol: gentle_recovery_checkin
+rationale_en: User has missed 5 consecutive behavior event days. Transitioning to lapsed state without punitive messaging.
+rationale_ar: غاب المستخدم عن تسجيل الأنشطة السلوكية لمدة ٥ أيام متتالية. تم الانتقال لحالة التوقف لبدء مسار العودة الرحيم.

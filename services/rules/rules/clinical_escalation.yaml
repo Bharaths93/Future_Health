@@ -1,0 +1,20 @@
+id: clinical_escalation
+name_en: Clinical Emergency Escalation
+name_ar: التصعيد الطبي الطارئ
+description_en: Immediate escalation to clinical_escalation state whenever red-flag symptoms or emergency language are detected.
+description_ar: تصعيد فوري إلى حالة التصعيد الطبي عند رصد أعراض حمراء حرجة أو مصطلحات طوارئ.
+priority: 100
+from_states:
+  - "*"
+conditions:
+  - field: has_red_flag_symptoms
+    operator: "=="
+    value: true
+actions:
+  - action_type: transition_state
+    target_state: clinical_escalation
+    details:
+      halt_behavioral_nudges: true
+      display_emergency_hotlines: true
+rationale_en: User reported severe acute symptoms or emergency language. Immediate clinical escalation triggered.
+rationale_ar: ذكر المستخدم أعراضاً حرجة أو مصطلحات طوارئ. تم تفعيل التصعيد الطبي الفوري وإيقاف التوجيهات السلوكية مؤقتاً.

@@ -1,0 +1,32 @@
+FROM python:3.12-slim
+
+WORKDIR /app
+
+# Install system dependencies
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    gcc libpq-dev && \
+    rm -rf /var/lib/apt/lists/*
+
+# Copy requirements
+COPY services/api/requirements.txt /app/services/api/requirements.txt
+COPY services/rules/requirements.txt /app/services/rules/requirements.txt
+COPY services/ai/requirements.txt /app/services/ai/requirements.txt
+
+# Install Python dependencies
+RUN pip install --no-cache-dir \
+    -r /app/services/api/requirements.txt \
+    -r /app/services/rules/requirements.txt \
+    -r /app/services/ai/requirements.txt
+
+# Copy source
+COPY services/ /app/services/
+COPY packages/ /app/packages/
+COPY seed/ /app/seed/
+
+# Set Python path
+ENV PYTHONPATH=/app
+
+EXPOSE 8000
+
+CMD ["uvicorn", "services.api.app.main:app", "--host", "0.0.0.0", "--port", "8000"]
+

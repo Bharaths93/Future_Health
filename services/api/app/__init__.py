@@ -1,0 +1,1 @@
+"""Nawayah API application package."""

@@ -1,0 +1,1181 @@
+{
+  "version": "1.0.0",
+  "actions": [
+    {
+      "action_id": "mov_walk_morning_15",
+      "behavior": "movement",
+      "title_en": "Morning walk",
+      "title_ar": "مشي صباحي",
+      "description_en": "A brisk 15-minute morning walk in your neighborhood",
+      "description_ar": "مشي سريع لمدة ١٥ دقيقة في حيك الصباح",
+      "minimum_version": {
+        "title_en": "2-minute stretch",
+        "title_ar": "تمدد لدقيقتين",
+        "duration_minutes": 2
+      },
+      "behavior_change_techniques": [
+        "goal_setting",
+        "action_planning",
+        "self_monitoring"
+      ],
+      "suitable_contexts": [
+        "morning_routine",
+        "flexible_schedule"
+      ],
+      "suitable_barriers": [],
+      "exclusions": [
+        "mobility_wheelchair"
+      ],
+      "safety_flags": [],
+      "duration_minutes": 15,
+      "size": "small"
+    },
+    {
+      "action_id": "mov_walk_short_5",
+      "behavior": "movement",
+      "title_en": "5-minute comeback walk",
+      "title_ar": "مشي عودة لخمس دقائق",
+      "description_en": "A gentle 5-minute walk — your first step back",
+      "description_ar": "مشي خفيف لخمس دقائق — خطوتك الأولى للعودة",
+      "minimum_version": {
+        "title_en": "Stand and stretch for 2 minutes",
+        "title_ar": "قف وتمدد لدقيقتين",
+        "duration_minutes": 2
+      },
+      "behavior_change_techniques": [
+        "graded_tasks",
+        "self_reward",
+        "action_planning"
+      ],
+      "suitable_contexts": [
+        "any",
+        "low_energy",
+        "time_pressure",
+        "recovery"
+      ],
+      "suitable_barriers": [
+        "time",
+        "energy",
+        "mood"
+      ],
+      "exclusions": [],
+      "safety_flags": [],
+      "duration_minutes": 5,
+      "size": "very_small"
+    },
+    {
+      "action_id": "mov_stairs_10",
+      "behavior": "movement",
+      "title_en": "Take the stairs",
+      "title_ar": "استخدم الدرج",
+      "description_en": "Use stairs instead of the elevator for 10 minutes of activity",
+      "description_ar": "استخدم الدرج بدل المصعد لعشر دقائق من النشاط",
+      "minimum_version": {
+        "title_en": "One flight of stairs",
+        "title_ar": "طابق واحد بالدرج",
+        "duration_minutes": 2
+      },
+      "behavior_change_techniques": [
+        "habit_substitution",
+        "self_monitoring"
+      ],
+      "suitable_contexts": [
+        "workplace",
+        "daily_routine"
+      ],
+      "suitable_barriers": [
+        "time"
+      ],
+      "exclusions": [
+        "mobility_wheelchair",
+        "knee_injury"
+      ],
+      "safety_flags": [
+        "joint_issues"
+      ],
+      "duration_minutes": 10,
+      "size": "small"
+    },
+    {
+      "action_id": "mov_desk_stretch_5",
+      "behavior": "movement",
+      "title_en": "Desk stretches",
+      "title_ar": "تمارين إطالة على المكتب",
+      "description_en": "5-minute stretching routine you can do at your desk",
+      "description_ar": "تمارين إطالة لخمس دقائق يمكنك أداؤها على مكتبك",
+      "minimum_version": {
+        "title_en": "Neck and shoulder rolls",
+        "title_ar": "تدوير الرقبة والكتفين",
+        "duration_minutes": 2
+      },
+      "behavior_change_techniques": [
+        "action_planning",
+        "habit_stacking"
+      ],
+      "suitable_contexts": [
+        "workplace",
+        "seated",
+        "time_pressure"
+      ],
+      "suitable_barriers": [
+        "time",
+        "energy",
+        "access_constraints"
+      ],
+      "exclusions": [],
+      "safety_flags": [],
+      "duration_minutes": 5,
+      "size": "very_small"
+    },
+    {
+      "action_id": "mov_evening_yoga_20",
+      "behavior": "movement",
+      "title_en": "Evening gentle yoga",
+      "title_ar": "يوغا خفيفة مسائية",
+      "description_en": "20 minutes of gentle yoga to unwind after your day",
+      "description_ar": "عشرون دقيقة يوغا خفيفة للاسترخاء بعد يومك",
+      "minimum_version": {
+        "title_en": "5-minute breathing + stretch",
+        "title_ar": "تنفس وإطالة لخمس دقائق",
+        "duration_minutes": 5
+      },
+      "behavior_change_techniques": [
+        "action_planning",
+        "self_reward",
+        "stress_management"
+      ],
+      "suitable_contexts": [
+        "evening_routine",
+        "home"
+      ],
+      "suitable_barriers": [
+        "mood",
+        "energy"
+      ],
+      "exclusions": [],
+      "safety_flags": [],
+      "duration_minutes": 20,
+      "size": "moderate"
+    },
+    {
+      "action_id": "mov_walk_lunch_15",
+      "behavior": "movement",
+      "title_en": "Lunchtime walk",
+      "title_ar": "مشي وقت الغداء",
+      "description_en": "A 15-minute walk during your lunch break",
+      "description_ar": "مشي لمدة ١٥ دقيقة أثناء استراحة الغداء",
+      "minimum_version": {
+        "title_en": "5-min walk around the building",
+        "title_ar": "مشي ٥ دقائق حول المبنى",
+        "duration_minutes": 5
+      },
+      "behavior_change_techniques": [
+        "action_planning",
+        "habit_stacking",
+        "social_support"
+      ],
+      "suitable_contexts": [
+        "workplace",
+        "midday"
+      ],
+      "suitable_barriers": [
+        "time"
+      ],
+      "exclusions": [],
+      "safety_flags": [
+        "heat_caution"
+      ],
+      "duration_minutes": 15,
+      "size": "small"
+    },
+    {
+      "action_id": "mov_swimming_30",
+      "behavior": "movement",
+      "title_en": "Swimming session",
+      "title_ar": "جلسة سباحة",
+      "description_en": "30 minutes of swimming at your local pool",
+      "description_ar": "ثلاثون دقيقة سباحة في المسبح القريب",
+      "minimum_version": {
+        "title_en": "10-min pool walk",
+        "title_ar": "مشي في المسبح ١٠ دقائق",
+        "duration_minutes": 10
+      },
+      "behavior_change_techniques": [
+        "action_planning",
+        "self_reward"
+      ],
+      "suitable_contexts": [
+        "pool_access",
+        "flexible_schedule"
+      ],
+      "suitable_barriers": [
+        "mood",
+        "energy"
+      ],
+      "exclusions": [],
+      "safety_flags": [],
+      "duration_minutes": 30,
+      "size": "moderate"
+    },
+    {
+      "action_id": "mov_family_walk_20",
+      "behavior": "movement",
+      "title_en": "Family walk",
+      "title_ar": "مشي عائلي",
+      "description_en": "A 20-minute walk with family members after dinner",
+      "description_ar": "مشي لعشرين دقيقة مع العائلة بعد العشاء",
+      "minimum_version": {
+        "title_en": "5-min walk with one family member",
+        "title_ar": "مشي ٥ دقائق مع أحد أفراد العائلة",
+        "duration_minutes": 5
+      },
+      "behavior_change_techniques": [
+        "social_support",
+        "action_planning",
+        "habit_stacking"
+      ],
+      "suitable_contexts": [
+        "evening_routine",
+        "family",
+        "caregiving"
+      ],
+      "suitable_barriers": [
+        "family_responsibility",
+        "mood"
+      ],
+      "exclusions": [],
+      "safety_flags": [
+        "heat_caution"
+      ],
+      "duration_minutes": 20,
+      "size": "moderate"
+    },
+    {
+      "action_id": "mov_chair_exercise_10",
+      "behavior": "movement",
+      "title_en": "Chair exercises",
+      "title_ar": "تمارين على الكرسي",
+      "description_en": "10 minutes of seated exercises for strength and flexibility",
+      "description_ar": "عشر دقائق تمارين جالس لتقوية ومرونة الجسم",
+      "minimum_version": {
+        "title_en": "3-min seated arm raises",
+        "title_ar": "رفع الذراعين جالسًا ٣ دقائق",
+        "duration_minutes": 3
+      },
+      "behavior_change_techniques": [
+        "graded_tasks",
+        "self_monitoring"
+      ],
+      "suitable_contexts": [
+        "workplace",
+        "seated",
+        "mobility_limited"
+      ],
+      "suitable_barriers": [
+        "energy",
+        "access_constraints"
+      ],
+      "exclusions": [],
+      "safety_flags": [],
+      "duration_minutes": 10,
+      "size": "small"
+    },
+    {
+      "action_id": "mov_dance_15",
+      "behavior": "movement",
+      "title_en": "Dance to your favorite songs",
+      "title_ar": "ارقص على أغانيك المفضلة",
+      "description_en": "Put on music and move freely for 15 minutes at home",
+      "description_ar": "شغّل موسيقاك وتحرك بحرية لمدة ١٥ دقيقة في المنزل",
+      "minimum_version": {
+        "title_en": "Dance to one song",
+        "title_ar": "ارقص على أغنية واحدة",
+        "duration_minutes": 3
+      },
+      "behavior_change_techniques": [
+        "self_reward",
+        "positive_affect"
+      ],
+      "suitable_contexts": [
+        "home",
+        "evening_routine"
+      ],
+      "suitable_barriers": [
+        "mood",
+        "energy"
+      ],
+      "exclusions": [],
+      "safety_flags": [],
+      "duration_minutes": 15,
+      "size": "small"
+    },
+    {
+      "action_id": "nut_water_track",
+      "behavior": "nutrition",
+      "title_en": "Track water intake",
+      "title_ar": "تتبع شرب الماء",
+      "description_en": "Drink and log 8 glasses of water throughout the day",
+      "description_ar": "اشرب وسجّل ثمانية أكواب ماء خلال اليوم",
+      "minimum_version": {
+        "title_en": "Drink one extra glass now",
+        "title_ar": "اشرب كوبًا إضافيًا الآن",
+        "duration_minutes": 1
+      },
+      "behavior_change_techniques": [
+        "self_monitoring",
+        "habit_stacking"
+      ],
+      "suitable_contexts": [
+        "any",
+        "workplace",
+        "home"
+      ],
+      "suitable_barriers": [],
+      "exclusions": [],
+      "safety_flags": [],
+      "duration_minutes": 5,
+      "size": "very_small"
+    },
+    {
+      "action_id": "nut_healthy_breakfast_15",
+      "behavior": "nutrition",
+      "title_en": "Prepare a balanced breakfast",
+      "title_ar": "حضّر إفطارًا متوازنًا",
+      "description_en": "Spend 15 minutes preparing a nutritious breakfast with protein, fiber, and fruit",
+      "description_ar": "خصّص ١٥ دقيقة لتحضير إفطار مغذٍ يحتوي بروتين وألياف وفاكهة",
+      "minimum_version": {
+        "title_en": "Add one fruit to your breakfast",
+        "title_ar": "أضف فاكهة واحدة لإفطارك",
+        "duration_minutes": 2
+      },
+      "behavior_change_techniques": [
+        "action_planning",
+        "goal_setting",
+        "habit_stacking"
+      ],
+      "suitable_contexts": [
+        "morning_routine",
+        "home"
+      ],
+      "suitable_barriers": [
+        "time"
+      ],
+      "exclusions": [],
+      "safety_flags": [
+        "food_allergies"
+      ],
+      "duration_minutes": 15,
+      "size": "small"
+    },
+    {
+      "action_id": "nut_veggie_add",
+      "behavior": "nutrition",
+      "title_en": "Add vegetables to one meal",
+      "title_ar": "أضف خضراوات لوجبة واحدة",
+      "description_en": "Include at least two servings of vegetables in one meal today",
+      "description_ar": "أضف حصتين من الخضراوات على الأقل في وجبة واحدة اليوم",
+      "minimum_version": {
+        "title_en": "Add one vegetable to any meal",
+        "title_ar": "أضف خضار واحد لأي وجبة",
+        "duration_minutes": 2
+      },
+      "behavior_change_techniques": [
+        "graded_tasks",
+        "goal_setting"
+      ],
+      "suitable_contexts": [
+        "any",
+        "home",
+        "dining_out"
+      ],
+      "suitable_barriers": [
+        "time",
+        "access_constraints"
+      ],
+      "exclusions": [],
+      "safety_flags": [
+        "food_allergies"
+      ],
+      "duration_minutes": 5,
+      "size": "very_small"
+    },
+    {
+      "action_id": "nut_meal_prep_30",
+      "behavior": "nutrition",
+      "title_en": "Meal prep for tomorrow",
+      "title_ar": "حضّر وجبات الغد",
+      "description_en": "Prepare healthy meals and snacks for tomorrow in 30 minutes",
+      "description_ar": "حضّر وجبات ووجبات خفيفة صحية للغد في ثلاثين دقيقة",
+      "minimum_version": {
+        "title_en": "Prepare one healthy snack",
+        "title_ar": "حضّر وجبة خفيفة صحية واحدة",
+        "duration_minutes": 10
+      },
+      "behavior_change_techniques": [
+        "action_planning",
+        "self_monitoring"
+      ],
+      "suitable_contexts": [
+        "evening_routine",
+        "home"
+      ],
+      "suitable_barriers": [
+        "time"
+      ],
+      "exclusions": [],
+      "safety_flags": [
+        "food_allergies"
+      ],
+      "duration_minutes": 30,
+      "size": "moderate"
+    },
+    {
+      "action_id": "nut_mindful_eating_10",
+      "behavior": "nutrition",
+      "title_en": "Mindful eating practice",
+      "title_ar": "ممارسة الأكل الواعي",
+      "description_en": "Eat one meal slowly and mindfully, savoring each bite for 10 minutes",
+      "description_ar": "تناول وجبة واحدة ببطء ووعي، استمتع بكل قضمة لمدة عشر دقائق",
+      "minimum_version": {
+        "title_en": "Eat first 3 bites mindfully",
+        "title_ar": "تناول أول ٣ لقيمات بوعي",
+        "duration_minutes": 3
+      },
+      "behavior_change_techniques": [
+        "self_monitoring",
+        "stress_management"
+      ],
+      "suitable_contexts": [
+        "any",
+        "home",
+        "workplace"
+      ],
+      "suitable_barriers": [
+        "mood",
+        "energy"
+      ],
+      "exclusions": [],
+      "safety_flags": [],
+      "duration_minutes": 10,
+      "size": "small"
+    },
+    {
+      "action_id": "nut_reduce_sugar",
+      "behavior": "nutrition",
+      "title_en": "Replace one sugary drink",
+      "title_ar": "استبدل مشروبًا سكريًا واحدًا",
+      "description_en": "Replace one sugary drink today with water, tea, or infused water",
+      "description_ar": "استبدل مشروبًا سكريًا واحدًا اليوم بماء أو شاي أو ماء منكّه",
+      "minimum_version": {
+        "title_en": "Drink water before your next sugary drink",
+        "title_ar": "اشرب ماء قبل مشروبك السكري التالي",
+        "duration_minutes": 1
+      },
+      "behavior_change_techniques": [
+        "habit_substitution",
+        "graded_tasks"
+      ],
+      "suitable_contexts": [
+        "any"
+      ],
+      "suitable_barriers": [
+        "mood"
+      ],
+      "exclusions": [],
+      "safety_flags": [],
+      "duration_minutes": 5,
+      "size": "very_small"
+    },
+    {
+      "action_id": "nut_cooking_traditional_25",
+      "behavior": "nutrition",
+      "title_en": "Cook a traditional healthy dish",
+      "title_ar": "اطبخ طبقًا تقليديًا صحيًا",
+      "description_en": "Prepare a lighter version of a favorite traditional dish",
+      "description_ar": "حضّر نسخة أخف من طبق تقليدي مفضل لديك",
+      "minimum_version": {
+        "title_en": "Plan the dish for tomorrow",
+        "title_ar": "خطط للطبق ليوم غد",
+        "duration_minutes": 5
+      },
+      "behavior_change_techniques": [
+        "action_planning",
+        "positive_affect",
+        "self_reward"
+      ],
+      "suitable_contexts": [
+        "home",
+        "evening_routine",
+        "family"
+      ],
+      "suitable_barriers": [
+        "mood"
+      ],
+      "exclusions": [],
+      "safety_flags": [
+        "food_allergies"
+      ],
+      "duration_minutes": 25,
+      "size": "moderate"
+    },
+    {
+      "action_id": "nut_portion_awareness",
+      "behavior": "nutrition",
+      "title_en": "Portion awareness check",
+      "title_ar": "فحص الوعي بالحصص",
+      "description_en": "Use your hand as a portion guide for one meal today",
+      "description_ar": "استخدم يدك كدليل للحصص في وجبة واحدة اليوم",
+      "minimum_version": {
+        "title_en": "Notice your plate size",
+        "title_ar": "لاحظ حجم طبقك",
+        "duration_minutes": 1
+      },
+      "behavior_change_techniques": [
+        "self_monitoring",
+        "graded_tasks"
+      ],
+      "suitable_contexts": [
+        "any"
+      ],
+      "suitable_barriers": [
+        "time"
+      ],
+      "exclusions": [],
+      "safety_flags": [
+        "eating_disorder_risk"
+      ],
+      "duration_minutes": 5,
+      "size": "very_small"
+    },
+    {
+      "action_id": "nut_healthy_snack_swap",
+      "behavior": "nutrition",
+      "title_en": "Healthy snack swap",
+      "title_ar": "استبدال وجبة خفيفة بصحية",
+      "description_en": "Replace one processed snack with nuts, fruit, or vegetables today",
+      "description_ar": "استبدل وجبة خفيفة مصنّعة واحدة بمكسرات أو فاكهة أو خضراوات اليوم",
+      "minimum_version": {
+        "title_en": "Eat one piece of fruit",
+        "title_ar": "تناول قطعة فاكهة واحدة",
+        "duration_minutes": 2
+      },
+      "behavior_change_techniques": [
+        "habit_substitution",
+        "self_reward"
+      ],
+      "suitable_contexts": [
+        "any",
+        "workplace"
+      ],
+      "suitable_barriers": [
+        "time",
+        "access_constraints"
+      ],
+      "exclusions": [],
+      "safety_flags": [
+        "food_allergies"
+      ],
+      "duration_minutes": 5,
+      "size": "very_small"
+    },
+    {
+      "action_id": "nut_dates_tradition",
+      "behavior": "nutrition",
+      "title_en": "Dates and water before meals",
+      "title_ar": "تمر وماء قبل الوجبات",
+      "description_en": "Start one meal with 3 dates and a glass of water — a traditional practice for satiety",
+      "description_ar": "ابدأ وجبة واحدة بثلاث تمرات وكوب ماء — عادة تقليدية تعزز الشبع",
+      "minimum_version": {
+        "title_en": "Drink water before your meal",
+        "title_ar": "اشرب ماء قبل وجبتك",
+        "duration_minutes": 1
+      },
+      "behavior_change_techniques": [
+        "habit_stacking",
+        "positive_affect"
+      ],
+      "suitable_contexts": [
+        "any",
+        "home",
+        "cultural"
+      ],
+      "suitable_barriers": [],
+      "exclusions": [],
+      "safety_flags": [
+        "diabetes_caution"
+      ],
+      "duration_minutes": 5,
+      "size": "very_small"
+    },
+    {
+      "action_id": "slp_bedtime_routine_15",
+      "behavior": "sleep",
+      "title_en": "Wind-down routine",
+      "title_ar": "روتين الاسترخاء",
+      "description_en": "A 15-minute wind-down routine: dim lights, put away screens, gentle stretching",
+      "description_ar": "روتين استرخاء لمدة ١٥ دقيقة: أطفئ الأنوار، ابتعد عن الشاشات، تمدد خفيف",
+      "minimum_version": {
+        "title_en": "Put phone away 5 min before bed",
+        "title_ar": "ابتعد عن الهاتف ٥ دقائق قبل النوم",
+        "duration_minutes": 5
+      },
+      "behavior_change_techniques": [
+        "habit_stacking",
+        "stimulus_control",
+        "action_planning"
+      ],
+      "suitable_contexts": [
+        "evening_routine",
+        "home"
+      ],
+      "suitable_barriers": [
+        "energy",
+        "mood"
+      ],
+      "exclusions": [],
+      "safety_flags": [],
+      "duration_minutes": 15,
+      "size": "small"
+    },
+    {
+      "action_id": "slp_consistent_wake_5",
+      "behavior": "sleep",
+      "title_en": "Consistent wake time",
+      "title_ar": "وقت استيقاظ ثابت",
+      "description_en": "Set and stick to the same wake-up time, even on weekends",
+      "description_ar": "حدّد والتزم بنفس وقت الاستيقاظ حتى في عطلة نهاية الأسبوع",
+      "minimum_version": {
+        "title_en": "Set an alarm for tomorrow",
+        "title_ar": "اضبط منبهًا للغد",
+        "duration_minutes": 1
+      },
+      "behavior_change_techniques": [
+        "goal_setting",
+        "self_monitoring"
+      ],
+      "suitable_contexts": [
+        "any"
+      ],
+      "suitable_barriers": [
+        "energy"
+      ],
+      "exclusions": [
+        "rotating_shift_strict"
+      ],
+      "safety_flags": [],
+      "duration_minutes": 5,
+      "size": "very_small"
+    },
+    {
+      "action_id": "slp_screen_cutoff_10",
+      "behavior": "sleep",
+      "title_en": "Screen-free last hour",
+      "title_ar": "ساعة بدون شاشات قبل النوم",
+      "description_en": "No screens for the last hour before bed; read, stretch, or journal instead",
+      "description_ar": "لا شاشات في الساعة الأخيرة قبل النوم؛ اقرأ أو تمدد أو اكتب يومياتك",
+      "minimum_version": {
+        "title_en": "No screens 15 min before bed",
+        "title_ar": "لا شاشات ١٥ دقيقة قبل النوم",
+        "duration_minutes": 15
+      },
+      "behavior_change_techniques": [
+        "stimulus_control",
+        "habit_substitution"
+      ],
+      "suitable_contexts": [
+        "evening_routine",
+        "home"
+      ],
+      "suitable_barriers": [
+        "mood"
+      ],
+      "exclusions": [],
+      "safety_flags": [],
+      "duration_minutes": 60,
+      "size": "moderate"
+    },
+    {
+      "action_id": "slp_breathing_5",
+      "behavior": "sleep",
+      "title_en": "Bedtime breathing exercise",
+      "title_ar": "تمرين تنفس قبل النوم",
+      "description_en": "Practice 4-7-8 breathing for 5 minutes in bed to fall asleep faster",
+      "description_ar": "مارس تنفس ٤-٧-٨ لمدة خمس دقائق في السرير للنوم أسرع",
+      "minimum_version": {
+        "title_en": "3 deep breaths in bed",
+        "title_ar": "ثلاثة أنفاس عميقة في السرير",
+        "duration_minutes": 1
+      },
+      "behavior_change_techniques": [
+        "stress_management",
+        "habit_stacking"
+      ],
+      "suitable_contexts": [
+        "bedtime",
+        "home"
+      ],
+      "suitable_barriers": [
+        "mood",
+        "energy"
+      ],
+      "exclusions": [],
+      "safety_flags": [],
+      "duration_minutes": 5,
+      "size": "very_small"
+    },
+    {
+      "action_id": "slp_nap_limit_20",
+      "behavior": "sleep",
+      "title_en": "Power nap (max 20 min)",
+      "title_ar": "قيلولة قصيرة (٢٠ دقيقة كحد أقصى)",
+      "description_en": "If you nap today, set an alarm for 20 minutes maximum",
+      "description_ar": "إذا أخذت قيلولة اليوم، اضبط المنبه على عشرين دقيقة كحد أقصى",
+      "minimum_version": {
+        "title_en": "Set nap alarm for 10 min",
+        "title_ar": "اضبط منبه القيلولة على ١٠ دقائق",
+        "duration_minutes": 10
+      },
+      "behavior_change_techniques": [
+        "self_monitoring",
+        "stimulus_control"
+      ],
+      "suitable_contexts": [
+        "midday",
+        "shift_worker"
+      ],
+      "suitable_barriers": [
+        "energy"
+      ],
+      "exclusions": [],
+      "safety_flags": [],
+      "duration_minutes": 20,
+      "size": "moderate"
+    },
+    {
+      "action_id": "slp_caffeine_cutoff",
+      "behavior": "sleep",
+      "title_en": "No caffeine after 2 PM",
+      "title_ar": "لا كافيين بعد الثانية ظهرًا",
+      "description_en": "Switch to decaf or herbal tea after 2 PM today",
+      "description_ar": "انتقل إلى مشروب بدون كافيين أو شاي أعشاب بعد الثانية ظهرًا",
+      "minimum_version": {
+        "title_en": "No caffeine after 4 PM",
+        "title_ar": "لا كافيين بعد الرابعة عصرًا",
+        "duration_minutes": 1
+      },
+      "behavior_change_techniques": [
+        "habit_substitution",
+        "stimulus_control"
+      ],
+      "suitable_contexts": [
+        "any"
+      ],
+      "suitable_barriers": [
+        "energy"
+      ],
+      "exclusions": [],
+      "safety_flags": [],
+      "duration_minutes": 5,
+      "size": "very_small"
+    },
+    {
+      "action_id": "slp_journal_10",
+      "behavior": "sleep",
+      "title_en": "Sleep journal",
+      "title_ar": "يوميات النوم",
+      "description_en": "Spend 10 minutes journaling before bed: write down worries and tomorrow's top 3 tasks",
+      "description_ar": "خصّص عشر دقائق لكتابة يومياتك قبل النوم: دوّن همومك وأهم ٣ مهام للغد",
+      "minimum_version": {
+        "title_en": "Write one worry and release it",
+        "title_ar": "اكتب همًا واحدًا واتركه",
+        "duration_minutes": 3
+      },
+      "behavior_change_techniques": [
+        "self_monitoring",
+        "stress_management"
+      ],
+      "suitable_contexts": [
+        "evening_routine",
+        "home"
+      ],
+      "suitable_barriers": [
+        "mood"
+      ],
+      "exclusions": [],
+      "safety_flags": [],
+      "duration_minutes": 10,
+      "size": "small"
+    },
+    {
+      "action_id": "slp_room_prep",
+      "behavior": "sleep",
+      "title_en": "Optimize your sleep environment",
+      "title_ar": "جهّز بيئة نومك",
+      "description_en": "Cool the room, use blackout curtains, and remove electronics",
+      "description_ar": "برّد الغرفة، استخدم ستائر معتمة، وأبعد الإلكترونيات",
+      "minimum_version": {
+        "title_en": "Move phone away from bed",
+        "title_ar": "أبعد الهاتف عن السرير",
+        "duration_minutes": 2
+      },
+      "behavior_change_techniques": [
+        "stimulus_control",
+        "action_planning"
+      ],
+      "suitable_contexts": [
+        "evening_routine",
+        "home"
+      ],
+      "suitable_barriers": [],
+      "exclusions": [],
+      "safety_flags": [],
+      "duration_minutes": 10,
+      "size": "small"
+    },
+    {
+      "action_id": "slp_gratitude_5",
+      "behavior": "sleep",
+      "title_en": "Gratitude before sleep",
+      "title_ar": "امتنان قبل النوم",
+      "description_en": "List 3 things you're grateful for before closing your eyes",
+      "description_ar": "عدّد ثلاثة أشياء تشعر بالامتنان لها قبل إغماض عينيك",
+      "minimum_version": {
+        "title_en": "Think of one good thing today",
+        "title_ar": "فكّر بشيء جيد حصل اليوم",
+        "duration_minutes": 1
+      },
+      "behavior_change_techniques": [
+        "positive_affect",
+        "stress_management"
+      ],
+      "suitable_contexts": [
+        "bedtime",
+        "home"
+      ],
+      "suitable_barriers": [
+        "mood"
+      ],
+      "exclusions": [],
+      "safety_flags": [],
+      "duration_minutes": 5,
+      "size": "very_small"
+    },
+    {
+      "action_id": "smk_delay_5",
+      "behavior": "smoking_cessation",
+      "title_en": "Delay and distract",
+      "title_ar": "أجّل وشتّت انتباهك",
+      "description_en": "When a craving hits, delay 5 minutes and do a breathing exercise",
+      "description_ar": "عندما تشعر بالرغبة، أجّل ٥ دقائق ومارس تمرين تنفس",
+      "minimum_version": {
+        "title_en": "Take 3 deep breaths",
+        "title_ar": "خذ ٣ أنفاس عميقة",
+        "duration_minutes": 1
+      },
+      "behavior_change_techniques": [
+        "distraction",
+        "stress_management",
+        "graded_tasks"
+      ],
+      "suitable_contexts": [
+        "any",
+        "craving"
+      ],
+      "suitable_barriers": [
+        "mood",
+        "energy"
+      ],
+      "exclusions": [],
+      "safety_flags": [],
+      "duration_minutes": 5,
+      "size": "very_small"
+    },
+    {
+      "action_id": "smk_trigger_log",
+      "behavior": "smoking_cessation",
+      "title_en": "Log your triggers",
+      "title_ar": "سجّل محفزاتك",
+      "description_en": "Each time you feel a craving, note the time, place, and feeling",
+      "description_ar": "كل مرة تشعر بالرغبة، سجّل الوقت والمكان والشعور",
+      "minimum_version": {
+        "title_en": "Note one trigger today",
+        "title_ar": "سجّل محفزًا واحدًا اليوم",
+        "duration_minutes": 1
+      },
+      "behavior_change_techniques": [
+        "self_monitoring",
+        "action_planning"
+      ],
+      "suitable_contexts": [
+        "any"
+      ],
+      "suitable_barriers": [],
+      "exclusions": [],
+      "safety_flags": [],
+      "duration_minutes": 5,
+      "size": "very_small"
+    },
+    {
+      "action_id": "smk_walk_craving_10",
+      "behavior": "smoking_cessation",
+      "title_en": "Walk off a craving",
+      "title_ar": "امشِ لتتغلب على الرغبة",
+      "description_en": "Take a 10-minute brisk walk when a craving strikes",
+      "description_ar": "امشِ بخطى سريعة لعشر دقائق عندما تضرب الرغبة",
+      "minimum_version": {
+        "title_en": "Step outside for 2 minutes",
+        "title_ar": "اخرج لدقيقتين",
+        "duration_minutes": 2
+      },
+      "behavior_change_techniques": [
+        "distraction",
+        "habit_substitution"
+      ],
+      "suitable_contexts": [
+        "any",
+        "craving"
+      ],
+      "suitable_barriers": [
+        "mood",
+        "energy"
+      ],
+      "exclusions": [
+        "mobility_wheelchair"
+      ],
+      "safety_flags": [
+        "heat_caution"
+      ],
+      "duration_minutes": 10,
+      "size": "small"
+    },
+    {
+      "action_id": "smk_reward_plan_15",
+      "behavior": "smoking_cessation",
+      "title_en": "Plan your smoke-free reward",
+      "title_ar": "خطط لمكافأة يومك بلا تدخين",
+      "description_en": "Calculate money saved and plan a healthy reward for each smoke-free milestone",
+      "description_ar": "احسب المال الذي وفرته وخطط لمكافأة صحية عند كل إنجاز بلا تدخين",
+      "minimum_version": {
+        "title_en": "Calculate today's savings",
+        "title_ar": "احسب وفر اليوم",
+        "duration_minutes": 3
+      },
+      "behavior_change_techniques": [
+        "self_reward",
+        "self_monitoring",
+        "goal_setting"
+      ],
+      "suitable_contexts": [
+        "any",
+        "evening_routine"
+      ],
+      "suitable_barriers": [
+        "mood"
+      ],
+      "exclusions": [],
+      "safety_flags": [],
+      "duration_minutes": 15,
+      "size": "small"
+    },
+    {
+      "action_id": "smk_oral_substitute",
+      "behavior": "smoking_cessation",
+      "title_en": "Healthy oral substitute",
+      "title_ar": "بديل فموي صحي",
+      "description_en": "Keep sugar-free gum, miswak, or carrots ready for cravings",
+      "description_ar": "جهّز علكة خالية من السكر أو مسواك أو جزر للحظات الرغبة",
+      "minimum_version": {
+        "title_en": "Chew gum for one craving",
+        "title_ar": "امضغ علكة عند رغبة واحدة",
+        "duration_minutes": 2
+      },
+      "behavior_change_techniques": [
+        "habit_substitution",
+        "stimulus_control"
+      ],
+      "suitable_contexts": [
+        "any",
+        "workplace"
+      ],
+      "suitable_barriers": [
+        "mood"
+      ],
+      "exclusions": [],
+      "safety_flags": [],
+      "duration_minutes": 5,
+      "size": "very_small"
+    },
+    {
+      "action_id": "smk_support_call_15",
+      "behavior": "smoking_cessation",
+      "title_en": "Call your support person",
+      "title_ar": "اتصل بشخص يدعمك",
+      "description_en": "Call or message your quit buddy or support person for 15 minutes",
+      "description_ar": "اتصل أو أرسل رسالة لصديق الإقلاع أو شخص يدعمك لمدة ١٥ دقيقة",
+      "minimum_version": {
+        "title_en": "Send one support message",
+        "title_ar": "أرسل رسالة دعم واحدة",
+        "duration_minutes": 2
+      },
+      "behavior_change_techniques": [
+        "social_support",
+        "stress_management"
+      ],
+      "suitable_contexts": [
+        "any",
+        "craving"
+      ],
+      "suitable_barriers": [
+        "mood",
+        "energy"
+      ],
+      "exclusions": [],
+      "safety_flags": [],
+      "duration_minutes": 15,
+      "size": "small"
+    },
+    {
+      "action_id": "smk_smoke_free_day_log",
+      "behavior": "smoking_cessation",
+      "title_en": "Log a smoke-free day",
+      "title_ar": "سجّل يومًا بلا تدخين",
+      "description_en": "At the end of the day, mark it as smoke-free and note how you feel",
+      "description_ar": "في نهاية اليوم، سجّله كيوم بلا تدخين ودوّن كيف تشعر",
+      "minimum_version": {
+        "title_en": "Check: smoke-free today?",
+        "title_ar": "تحقق: بلا تدخين اليوم؟",
+        "duration_minutes": 1
+      },
+      "behavior_change_techniques": [
+        "self_monitoring",
+        "positive_affect"
+      ],
+      "suitable_contexts": [
+        "evening_routine"
+      ],
+      "suitable_barriers": [],
+      "exclusions": [],
+      "safety_flags": [],
+      "duration_minutes": 5,
+      "size": "very_small"
+    },
+    {
+      "action_id": "smk_breathing_craving_5",
+      "behavior": "smoking_cessation",
+      "title_en": "Craving breathing technique",
+      "title_ar": "تقنية تنفس لمواجهة الرغبة",
+      "description_en": "Practice the 4-4-4 box breathing when a craving comes",
+      "description_ar": "مارس تنفس الصندوق ٤-٤-٤ عندما تأتي الرغبة",
+      "minimum_version": {
+        "title_en": "One round of box breathing",
+        "title_ar": "جولة واحدة من تنفس الصندوق",
+        "duration_minutes": 1
+      },
+      "behavior_change_techniques": [
+        "stress_management",
+        "distraction"
+      ],
+      "suitable_contexts": [
+        "any",
+        "craving",
+        "workplace"
+      ],
+      "suitable_barriers": [
+        "mood",
+        "energy"
+      ],
+      "exclusions": [],
+      "safety_flags": [],
+      "duration_minutes": 5,
+      "size": "very_small"
+    },
+    {
+      "action_id": "smk_avoid_trigger_place",
+      "behavior": "smoking_cessation",
+      "title_en": "Avoid one trigger location",
+      "title_ar": "تجنّب مكانًا محفزًا واحدًا",
+      "description_en": "Identify and avoid your strongest smoking trigger location today",
+      "description_ar": "حدّد وتجنّب أقوى مكان محفز للتدخين اليوم",
+      "minimum_version": {
+        "title_en": "Identify your trigger location",
+        "title_ar": "حدّد المكان المحفز",
+        "duration_minutes": 2
+      },
+      "behavior_change_techniques": [
+        "stimulus_control",
+        "action_planning"
+      ],
+      "suitable_contexts": [
+        "any"
+      ],
+      "suitable_barriers": [],
+      "exclusions": [],
+      "safety_flags": [],
+      "duration_minutes": 10,
+      "size": "small"
+    },
+    {
+      "action_id": "smk_nicotine_reduction",
+      "behavior": "smoking_cessation",
+      "title_en": "Reduce by one cigarette today",
+      "title_ar": "قلّل سيجارة واحدة اليوم",
+      "description_en": "Smoke one fewer cigarette than yesterday — track the count",
+      "description_ar": "دخّن سيجارة واحدة أقل من الأمس — تتبع العدد",
+      "minimum_version": {
+        "title_en": "Delay your first cigarette by 30 min",
+        "title_ar": "أجّل سيجارتك الأولى ٣٠ دقيقة",
+        "duration_minutes": 1
+      },
+      "behavior_change_techniques": [
+        "graded_tasks",
+        "self_monitoring",
+        "goal_setting"
+      ],
+      "suitable_contexts": [
+        "any"
+      ],
+      "suitable_barriers": [
+        "mood",
+        "energy"
+      ],
+      "exclusions": [],
+      "safety_flags": [
+        "nicotine_withdrawal"
+      ],
+      "duration_minutes": 5,
+      "size": "very_small"
+    },
+    {
+      "action_id": "slp_body_scan_10",
+      "behavior": "sleep",
+      "title_en": "Body scan relaxation",
+      "title_ar": "استرخاء الجسم التدريجي",
+      "description_en": "Slowly relax each muscle group from toes to head to ease into sleep",
+      "description_ar": "ارخِ تدريجيًا كل مجموعة عضلية من أصابع القدم حتى الرأس لتهيئة جسمك للنوم",
+      "minimum_version": {
+        "title_en": "Take 3 slow deep breaths before sleep",
+        "title_ar": "خذ 3 أنفاس عميقة وبطيئة قبل النوم",
+        "duration_minutes": 2
+      },
+      "behavior_change_techniques": [
+        "relaxation",
+        "mindfulness",
+        "stress_management"
+      ],
+      "suitable_contexts": [
+        "bedtime",
+        "home",
+        "shift_worker"
+      ],
+      "suitable_barriers": [
+        "stress",
+        "anxiety",
+        "shift_work"
+      ],
+      "exclusions": [],
+      "safety_flags": [],
+      "duration_minutes": 10,
+      "size": "small"
+    }
+  ]
+}

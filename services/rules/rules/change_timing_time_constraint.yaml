@@ -1,0 +1,21 @@
+id: change_timing_time_constraint
+name_en: Change Action Timing on Time Constraint
+name_ar: تغيير توقيت النشاط عند ضيق الوقت
+description_en: Shifts action scheduling when the user reports time constraints or schedule conflicts.
+description_ar: يغير توقيت النشاط المجدول عندما يبلغ المستخدم عن عائق ضيق الوقت أو تضارب المواعيد.
+priority: 70
+from_states:
+  - maintaining
+  - struggling
+  - starting
+conditions:
+  - field: barrier
+    operator: "=="
+    value: time
+actions:
+  - action_type: reschedule
+    timing_adjustment: shift_to_flexible_micro_window
+    details:
+      suggested_window: evening_wind_down
+rationale_en: User reported severe time constraints. Shifting intervention to flexible micro-moments.
+rationale_ar: أبلغ المستخدم عن عائق ضيق الوقت. تم تحويل التوقيت إلى فترات دقيقة مرنة خلال اليوم.
